@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I Putu Mahadira Putra - CV</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Mobile Navigation -->
+    <nav class="mobile-nav d-lg-none">
+        <div class="container">
+            <div class="mobile-nav-content">
+                <span class="mobile-name">I Putu Mahadira Putra</span>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="mobile-close-btn" id="mobileCloseBtn">
+            <i class="fas fa-times"></i>
+        </button>
+        <div class="mobile-menu-items">
+            <a href="#profile" class="mobile-menu-item">Profile</a>
+            <a href="#experience" class="mobile-menu-item">Experience</a>
+            <a href="#education" class="mobile-menu-item">Education</a>
+            <a href="#skills" class="mobile-menu-item">Skills</a>
+            <a href="#contact" class="mobile-menu-item">Contact</a>
+        </div>
+    </div>
+
+    <div class="container py-3 py-lg-4">
+        <div class="row">
+            <!-- Left Column -->
+            <div class="col-lg-4">
+                <!-- Profile Header Card -->
+                <div class="glass-card profile-header">
+                    <div class="profile-image text-center">
+                        <img src="img/profile.jpg" 
+                             alt="I Putu Mahadira Putra" class="profile-img">
+                    </div>
+                    <div class="profile-info text-center mt-3">
+                        <h1 class="profile-name">I Putu Mahadira Putra</h1>
+                        <h2 class="profile-title">Mahasiswa Teknologi Informasi</h2>
+                        <div class="profile-badges">
+                            <span class="profile-badge">Semester 3</span>
+                            <span class="profile-badge">Web Developer</span>
+                        </div>
+                        <div class="profile-status mt-2">
+                            <span class="status-indicator"></span>
+                            Aktif mencari pengalaman magang
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Card -->
+                <div class="glass-card contact-info" id="contact">
+                    <h3 class="section-title">
+                        <i class="fas fa-address-book me-2"></i>Kontak
+                    </h3>
+                    <p><i class="fas fa-phone"></i> +62 877-5833-5815</p>
+                    <p><i class="fas fa-envelope"></i> 240040035@stikom-bali.ac.id</p>
+                    <p><i class="fas fa-map-marker-alt"></i> ITB STIKOM Bali Renon</p>
+                    <div class="social-links mt-4">
+                        <a href="https://www.instagram.com/mahadira_m" class="social-link" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://github.com/MahadiraMM" class="social-link" target="_blank">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://wa.me/6287758335815" class="social-link" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Education Card -->
+                <div class="glass-card" id="education">
+                    <h3 class="section-title">
+                        <i class="fas fa-graduation-cap me-2"></i>Pendidikan
+                    </h3>
+                    <div class="education-item mb-4">
+                        <div class="year">2024 - Sekarang</div>
+                        <div class="degree">S1 Teknologi Informasi</div>
+                        <div class="university">ITB STIKOM Bali Renon</div>
+                        <small class="text-muted">NIM: 240040035 | Kelas: CA244</small>
+                    </div>
+                    <div class="education-item">
+                        <div class="year">2020 - 2022</div>
+                        <div class="degree">SMK Jurusan Multimedia</div>
+                        <div class="university">SMK PGRI 3 Badung</div>
+                    </div>
+                </div>
+
+                <!-- Skills Card -->
+                <div class="glass-card" id="skills">
+                    <h3 class="section-title">
+                        <i class="fas fa-code me-2"></i>Keahlian Teknis
+                    </h3>
+                    <div class="skills-container">
+                        <div class="skill-item">
+                            <span class="skill-name">Programming</span>
+                            <div class="skill-level">
+                                <div class="skill-bar" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Web Development</span>
+                            <div class="skill-level">
+                                <div class="skill-bar" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Database</span>
+                            <div class="skill-level">
+                                <div class="skill-bar" style="width: 70%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Design Tools</span>
+                            <div class="skill-level">
+                                <div class="skill-bar" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="expertise-container mt-3">
+                        <span class="expertise-badge">JavaScript</span>
+                        <span class="expertise-badge">C++</span>
+                        <span class="expertise-badge">Java</span>
+                        <span class="expertise-badge">HTML/CSS</span>
+                        <span class="expertise-badge">Bootstrap</span>
+                        <span class="expertise-badge">MySQL</span>
+                        <span class="expertise-badge">Git</span>
+                        <span class="expertise-badge">VS Code</span>
+                        <span class="expertise-badge">Figma</span>
+                        <span class="expertise-badge">Adobe Photoshop</span>
+                    </div>
+                </div>
+
+                <!-- Language Card -->
+                <div class="glass-card">
+                    <h3 class="section-title">
+                        <i class="fas fa-language me-2"></i>Bahasa
+                    </h3>
+                    <div class="language-item">
+                        <div class="language-name">Bahasa Indonesia <span class="language-level-text">Native</span></div>
+                        <div class="progress">
+                            <div class="progress-bar bg-primary" role="progressbar" style="width: 100%"></div>
+                        </div>
+                    </div>
+                    <div class="language-item">
+                        <div class="language-name">English <span class="language-level-text">Intermediate</span></div>
+                        <div class="progress">
+                            <div class="progress-bar bg-primary" role="progressbar" style="width: 65%"></div>
+                        </div>
+                    </div>
+                    <div class="language-item">
+                        <div class="language-name">Japanese <span class="language-level-text">Basic</span></div>
+                        <div class="progress">
+                            <div class="progress-bar bg-primary" role="progressbar" style="width: 40%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hobbies Card -->
+                <div class="glass-card">
+                    <h3 class="section-title">
+                        <i class="fas fa-heart me-2"></i>Hobi & Minat
+                    </h3>
+                    <div class="hobbies-container">
+                        <span class="hobby-badge">Web Development</span>
+                        <span class="hobby-badge">UI/UX Design</span>
+                        <span class="hobby-badge">Photography</span>
+                        <span class="hobby-badge">Playing Rubik's Cube</span>
+                        <span class="hobby-badge">Mobile/PC Games</span>
+                        <span class="hobby-badge">Traveling</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column -->
+            <div class="col-lg-8">
+                <!-- Profile Card -->
+                <div class="glass-card" id="profile">
+                    <h3 class="section-title">
+                        <i class="fas fa-user me-2"></i>Profil 
+                    </h3>
+                    <p class="profile-summary">
+                        Mahasiswa Teknologi Informasi semester 3 di ITB STIKOM Bali yang antusias dalam pengembangan web. 
+                        Memiliki ketertarikan kuat dalam programming dan pengembangan aplikasi. 
+                        Senang mempelajari teknologi baru dan berkolaborasi dalam tim untuk menciptakan solusi inovatif.
+                    </p>
+                    <div class="profile-stats row text-center mt-4">
+                        <div class="col-4">
+                            <div class="stat-number">3</div>
+                            <div class="stat-label">Semester</div>
+                        </div>
+                        <div class="col-4">
+                            <div class="stat-number">5+</div>
+                            <div class="stat-label">Tools</div>
+                        </div>
+                        <div class="col-4">
+                            <div class="stat-number">3+</div>
+                            <div class="stat-label">Bahasa</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience Card -->
+                <div class="glass-card" id="experience">
+                    <h3 class="section-title">
+                        <i class="fas fa-briefcase me-2"></i>Pengalaman
+                    </h3>
+                    
+                    <div class="experience-item">
+                        <div class="experience-header">
+                            <div class="year-badge">2025</div>
+                            <h4 class="position">Mitra Driver</h4>
+                            <div class="company">Gojek & Grab</div>
+                        </div>
+                        <p class="mt-3">
+                            Berpengalaman sebagai mitra driver di platform transportasi online.
+                        </p>
+                    </div>
+                    
+                    <div class="experience-item">
+                        <div class="experience-header">
+                            <div class="year-badge">2023 - 2024</div>
+                            <h4 class="position">Staff Percetakan</h4>
+                            <div class="company">BLI Print Dalung</div>
+                        </div>
+                        <p class="mt-3">
+                            Bertanggung jawab dalam berbagai divisi percetakan:
+                        </p>
+                        <div class="experience-highlights">
+                            <span class="highlight">Finishing</span>
+                            <span class="highlight">Kasir</span>
+                            <span class="highlight">Design</span>
+                            <span class="highlight">Operator Mesin</span>
+                            <span class="highlight">Admin Media Sosial</span>
+                        </div>
+                    </div>
+                    
+                    <div class="experience-item">
+                        <div class="experience-header">
+                            <div class="year-badge">2021</div>
+                            <h4 class="position">Magang</h4>
+                            <div class="company">Rumah Media</div>
+                        </div>
+                        <p class="mt-3">
+                            Pengalaman magang di bidang media dan konten kreatif:
+                        </p>
+                        <div class="experience-highlights">
+                            <span class="highlight">Content Management</span>
+                            <span class="highlight">Admin Media Sosial</span>
+                            <span class="highlight">Kameraman</span>
+                            <span class="highlight">Photographer</span>
+                            <span class="highlight">Video Editor</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projects Card -->
+                <div class="glass-card">
+                    <h3 class="section-title">
+                        <i class="fas fa-laptop-code me-2"></i>Proyek & Portfolio
+                    </h3>
+                    
+                    <div class="project-item">
+                        <h4 class="project-title">Website Portfolio</h4>
+                        <p class="project-description">
+                            Website portfolio pribadi yang menampilkan skill dan pengalaman.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-badge">HTML</span>
+                            <span class="tech-badge">CSS</span>
+                            <span class="tech-badge">JavaScript</span>
+                            <span class="tech-badge">Bootstrap</span>
+                        </div>
+                        <a href="https://mahadiramm.github.io/coba/" class="project-link" target="_blank">
+                            <i class="fas fa-external-link-alt me-2"></i>Lihat Proyek
+                        </a>
+                    </div>
+
+                    <div class="project-item">
+                        <h4 class="project-title">Proyek Kampus</h4>
+                        <p class="project-description">
+                            Berbagai tugas dan proyek programming dari perkuliahan.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-badge">Java</span>
+                            <span class="tech-badge">C++</span>
+                            <span class="tech-badge">MySQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Availability Card -->
+                <div class="glass-card availability-card">
+                    <h3 class="section-title">
+                        <i class="fas fa-calendar-check me-2"></i>Ketersediaan
+                    </h3>
+                    <div class="availability-content">
+                        <div class="availability-item">
+                            <i class="fas fa-graduation-cap availability-icon"></i>
+                            <div class="availability-info">
+                                <h5>Magang</h5>
+                                <p>Tersedia untuk program magang di bidang IT</p>
+                            </div>
+                        </div>
+                        <div class="availability-item">
+                            <i class="fas fa-laptop-code availability-icon"></i>
+                            <div class="availability-info">
+                                <h5>Proyek Freelance</h5>
+                                <p>Menerima proyek web development dan design</p>
+                            </div>
+                        </div>
+                        <div class="availability-item">
+                            <i class="fas fa-users availability-icon"></i>
+                            <div class="availability-info">
+                                <h5>Kolaborasi</h5>
+                                <p>Terbuka untuk kolaborasi project programming</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="text-center mt-4 mt-lg-5">
+            <p class="mb-0">&copy; 2025 I Putu Mahadira Putra. All rights reserved.</p>
+            <p class="mb-0">Mahasiswa Teknologi Informasi - ITB STIKOM Bali | UTS Pemrograman Web</p>
+        </footer>
+    </div>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-actions">
+        <button class="floating-btn" id="themeToggle">
+            <i class="fas fa-moon"></i>
+        </button>
+        <button class="floating-btn" id="printBtn">
+            <i class="fas fa-print"></i>
+        </button>
+        <button class="floating-btn primary" id="contactBtn">
+            <i class="fas fa-envelope"></i>
+        </button>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
